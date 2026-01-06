@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPS Camera - Absensi KP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📸 GPS Camera</h1>
+        <p class="subtitle">Aplikasi Absensi Kuliah Praktik</p>
+        
+        <!-- Tempat Video dari Kamera -->
+        <div class="camera-container">
+            <video id="video" autoplay></video>
+            <canvas id="canvas"></canvas>
+        </div>
+        
+        <!-- Informasi GPS -->
+        <div class="info-box">
+            <p id="location-info">📍 Menunggu lokasi...</p>
+            <p id="time-info">🕒 --</p>
+        </div>
+        
+        <!-- Tombol-Tombol -->
+        <div class="button-group">
+            <button id="startBtn" class="btn btn-primary">Buka Kamera</button>
+            <button id="switchBtn" class="btn btn-secondary" disabled>🔄 Ganti Kamera</button>
+            <button id="captureBtn" class="btn btn-success" disabled>📸 Ambil Foto</button>
+        </div>
+
+        <div class="button-group">
+            <button id="retakeBtn" class="btn btn-warning" disabled>🔁 Ambil Lagi</button>
+            <button id="downloadBtn" class="btn btn-download" disabled>💾 Download Foto</button>
+        </div>
+        
+        <!-- Hasil Foto -->
+        <div id="result" class="result-container"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
